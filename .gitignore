@@ -1,0 +1,15 @@
+# DuckDB
+*.duckdb
+*.wal
+
+# CSV / ZIP data
+*.csv
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Logs
+*.log
